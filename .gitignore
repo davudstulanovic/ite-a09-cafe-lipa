@@ -1,0 +1,7 @@
+
+dist/
+*.txt
+!allergens.txt
+payment.env
+
+
