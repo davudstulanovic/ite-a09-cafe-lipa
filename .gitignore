@@ -5,3 +5,4 @@ dist/
 payment.env
 
 
+.DS_Store
