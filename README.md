@@ -2,29 +2,20 @@
 
 Davud Štulanović, Thursday group
 
-## Part 1
-![Part 1](screenshots/01-setup.png)
+## Screenshots
 
-## Part 2
-![Part 2](screenshots/02-gitignore.png)
+![Screenshot 1](screenshots/Screenshot%202026-12-04%20at%2000.08.55.png)
 
-## Part 3
-![Part 3](screenshots/03-restore.png)
+![Screenshot 2](screenshots/Screenshot%202026-12-04%20at%2000.10.25.png)
 
-## Part 4
-![Part 4](screenshots/04-github.png)
+![Screenshot 3](screenshots/Screenshot%202026-12-04%20at%2000.12.05.png)
 
-## Part 5 - Rebase Conflict
-![Part 5](screenshots/05-rebase-conflict.png)
+![Screenshot 4](screenshots/Screenshot%202026-12-04%20at%2000.12.50.png)
 
-## Part 5 - Rebase Done
-![Part 5 Done](screenshots/06-rebase-done.png)
+![Screenshot 5](screenshots/Screenshot%202026-12-04%20at%2000.13.18.png)
 
-## Part 6
-![Part 6](screenshots/07-cherry-pick.png)
+![Screenshot 6](screenshots/Screenshot%202026-12-04%20at%2000.13.42.png)
 
-## Part 7
-![Part 7](screenshots/08-stash.png)
+![Screenshot 7](screenshots/Screenshot%202026-12-04%20at%2000.14.17.png)
 
-## Part 8
-![Part 8](screenshots/09-history.png)
+![Screenshot 8](screenshots/Screenshot%202026-12-04%20at%2000.15.03.png)
